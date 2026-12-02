@@ -1,8 +1,8 @@
 class Checkmate < Formula
   desc "Command-based compliance checks for Linux, macOS and Windows"
   homepage "https://github.com/rtulke/checkmate"
-  url "https://github.com/rtulke/checkmate/archive/refs/tags/v2.4.0.tar.gz"
-  sha256 "5372cb1a1d27b587f5829212d24ed27e3cf3b2f82cfcb342a173818b32c5be69"
+  url "https://github.com/rtulke/checkmate/archive/refs/tags/v2.4.1.tar.gz"
+  sha256 "f771dea14c2ca8e0345fbfe42dccbc93fdedb0521be911ab98e40fcd79a932b8"
   license "Apache-2.0"
   head "https://github.com/rtulke/checkmate.git", branch: "main"
 
